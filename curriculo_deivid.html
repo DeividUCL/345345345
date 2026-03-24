@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currículo - Deivid Ferreira</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f0f2f5; color: #222; }
+
+  .page {
+    max-width: 820px;
+    margin: 32px auto;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .header {
+    background: linear-gradient(135deg, #1a2f5e 0%, #2d55a0 100%);
+    color: #fff;
+    padding: 40px 48px 32px;
+  }
+  .header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 1px; }
+  .header h2 { font-size: 1rem; font-weight: 400; color: #a8c4f0; margin-top: 4px; letter-spacing: 0.5px; }
+  .contact-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 20px;
+    font-size: 0.82rem;
+    color: #cfe0ff;
+  }
+  .contact-bar span { display: flex; align-items: center; gap: 6px; }
+
+  .body { display: grid; grid-template-columns: 1fr 260px; }
+
+  .main { padding: 36px 40px; border-right: 1px solid #e8ecf2; }
+  .sidebar { padding: 36px 28px; background: #f7f9fd; }
+
+  .section { margin-bottom: 30px; }
+  .section:last-child { margin-bottom: 0; }
+
+  .section-title {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #2d55a0;
+    border-bottom: 2px solid #2d55a0;
+    padding-bottom: 6px;
+    margin-bottom: 16px;
+  }
+
+  .resumo p { font-size: 0.87rem; line-height: 1.8; color: #444; }
+
+  .exp-item { margin-bottom: 22px; }
+  .exp-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 6px; }
+  .exp-cargo { font-weight: 700; font-size: 0.93rem; color: #1a2f5e; }
+  .exp-empresa { font-size: 0.85rem; color: #2d55a0; font-weight: 600; margin-top: 3px; }
+  .exp-period {
+    font-size: 0.74rem;
+    color: #fff;
+    background: #2d55a0;
+    padding: 3px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+  .exp-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag {
+    font-size: 0.72rem;
+    background: #e8eef8;
+    color: #2d55a0;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+  }
+
+  .edu-item { margin-bottom: 14px; }
+  .edu-curso { font-weight: 700; font-size: 0.92rem; color: #1a2f5e; }
+  .edu-grau { font-size: 0.8rem; color: #666; margin-top: 3px; }
+
+  .skill-list { list-style: none; }
+  .skill-list li {
+    font-size: 0.83rem;
+    color: #333;
+    padding: 6px 0;
+    border-bottom: 1px solid #e4e9f2;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .skill-list li::before {
+    content: '';
+    width: 7px;
+    height: 7px;
+    background: #2d55a0;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .lang-item { margin-bottom: 14px; }
+  .lang-name { font-size: 0.85rem; font-weight: 600; color: #1a2f5e; }
+  .lang-level { font-size: 0.75rem; color: #888; margin-top: 2px; }
+  .lang-bar { height: 5px; background: #dde4f0; border-radius: 10px; margin-top: 6px; }
+  .lang-fill { height: 100%; background: #2d55a0; border-radius: 10px; }
+
+  @media print {
+    body { background: #fff; }
+    .page { margin: 0; box-shadow: none; border-radius: 0; max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <h1>Deivid Ferreira</h1>
+    <h2>Desenvolvedor Full Stack</h2>
+    <div class="contact-bar">
+      <span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.81 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        (27) 99602-2179
+      </span>
+      <span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Serra Sede – Residencial Centro da Serra, Rua Azaleia, 1050 – ES
+      </span>
+      <span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        linkedin.com/in/deivid-ferreira-a07769208
+      </span>
+    </div>
+  </div>
+
+  <div class="body">
+
+    <div class="main">
+
+      <div class="section resumo">
+        <div class="section-title">Resumo Profissional</div>
+        <p>Desenvolvedor Full Stack, formado em Sistemas de Informação, com atuação no desenvolvimento de aplicações web. Trabalho no front-end com Vue.js e no back-end com ASP.NET Web API, utilizando SQL Server para gerenciamento de banco de dados e aplicando boas práticas de desenvolvimento e DevOps ao longo do ciclo de vida das aplicações. Estou em constante evolução técnica, buscando aprimorar minhas habilidades, escrever código de qualidade e contribuir com soluções eficientes que gerem valor real para usuários e para o negócio.</p>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Experiência Profissional</div>
+        <div class="exp-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-cargo">Desenvolvedor Web Full Stack</div>
+              <div class="exp-empresa">Tectrilha Software</div>
+            </div>
+            <span class="exp-period">Jun/2024 – Atual</span>
+          </div>
+          <div class="exp-tags">
+            <span class="tag">.NET Framework</span>
+            <span class="tag">ASP.NET Web API</span>
+            <span class="tag">Vue.js</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">Microsserviços</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Formação Acadêmica</div>
+        <div class="edu-item">
+          <div class="edu-curso">Bacharelado em Sistemas de Informação</div>
+          <div class="edu-grau">UCL – Fev/2021 a Dez/2025</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-curso">Técnico em Informática</div>
+          <div class="edu-grau">IFES – Fev/2018 a Dez/2019</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="sidebar">
+
+      <div class="section">
+        <div class="section-title">Habilidades Técnicas</div>
+        <ul class="skill-list">
+          <li>Vue.js</li>
+          <li>TypeScript</li>
+          <li>ASP.NET Web API</li>
+          <li>.NET Framework</li>
+          <li>Microsoft SQL Server</li>
+          <li>Microsserviços</li>
+          <li>DevOps</li>
+          <li>GitHub</li>
+          <li>Testes Unitários</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Idiomas</div>
+        <div class="lang-item">
+          <div class="lang-name">Inglês</div>
+          <div class="lang-level">Técnico</div>
+          <div class="lang-bar"><div class="lang-fill" style="width:50%"></div></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Perfil</div>
+        <ul class="skill-list">
+          <li>Proativo</li>
+          <li>Busca contínua por aprendizado</li>
+          <li>Foco em qualidade de código</li>
+          <li>Orientado a resultados</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
